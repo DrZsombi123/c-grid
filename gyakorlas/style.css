@@ -1,0 +1,101 @@
+/* GYAKORLÓ CSS – töltsd ki magad!
+   Feladat: FELADAT.md | Segédlet: ../GRID_segedlet.md | Megoldás: MEGOLDAS/ */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    color: #222;
+}
+
+h1 {
+    text-align: center;
+}
+
+
+/* 1. A .terv legyen grid-konténer, mobilon 1 oszloppal, egységes térközzel. */
+.terv {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+
+/* A .nap is legyen grid (gyakorlatok egymás alatt).
+   Állítsd be a grid-auto-rows-t (kell a span2-höz!), és adj neki
+   paddinget, fehér hátteret, lekerekített sarkot, árnyékot, gap-et. */
+.nap {
+    display : grid;
+    grid-auto-rows: minmax(56px, auto);
+    gap: 10px;
+    padding: 12px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+
+}
+
+.nap h2 {
+    margin: 0 0 6px;
+    text-align: center;
+}
+
+
+/* Egy gyakorlat: középre igazított tartalom, padding, lekerekített sarok, árnyék. */
+.gyak {
+    text-align: center;
+    font-weight: bold;
+}
+
+.info {
+    font-size: .75rem;
+    font-weight: normal;
+    opacity: .7;
+    margin-top: 4px;
+}
+
+
+/* 5. A .span2 fogjon át 2 sort (magasabb legyen). */
+.span2 {
+    grid-row: span 2;
+
+}
+
+
+/* 3. Adj mindegyik típusnak külön háttérszínt. */
+.kardio   { background: #ffd6a5; }
+.ero      { background: #caffbf; }
+.nyujtas  { background: #a0c4ff; }
+.piheno   { background: #9bf6ff; }
+
+
+/* 4. Animáció CSAK a kardio blokkokon (pl. lebegés + hover nagyítás).
+   Ide kell egy @keyframes is. */
+@keyframes lebeges{
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+    100% { transform: translateY(0); }
+
+}
+
+
+/* 2. Töréspontok: 700px-nél 2 oszlop, 1100px-nél 3 oszlop. */
+@media screen and (min-width: 700px) {
+    .terv {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+@media screen and (min-width: 1100px) {
+    .terv {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}

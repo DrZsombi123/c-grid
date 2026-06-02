@@ -1,0 +1,14 @@
+C:\Users\giran\Desktop\diakok\diakok\bin\Debug\net10.0\diakok.exe
+C:\Users\giran\Desktop\diakok\diakok\bin\Debug\net10.0\diakok.deps.json
+C:\Users\giran\Desktop\diakok\diakok\bin\Debug\net10.0\diakok.runtimeconfig.json
+C:\Users\giran\Desktop\diakok\diakok\bin\Debug\net10.0\diakok.dll
+C:\Users\giran\Desktop\diakok\diakok\bin\Debug\net10.0\diakok.pdb
+C:\Users\giran\Desktop\diakok\diakok\obj\Debug\net10.0\diakok.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\giran\Desktop\diakok\diakok\obj\Debug\net10.0\diakok.AssemblyInfoInputs.cache
+C:\Users\giran\Desktop\diakok\diakok\obj\Debug\net10.0\diakok.AssemblyInfo.cs
+C:\Users\giran\Desktop\diakok\diakok\obj\Debug\net10.0\diakok.csproj.CoreCompileInputs.cache
+C:\Users\giran\Desktop\diakok\diakok\obj\Debug\net10.0\diakok.dll
+C:\Users\giran\Desktop\diakok\diakok\obj\Debug\net10.0\refint\diakok.dll
+C:\Users\giran\Desktop\diakok\diakok\obj\Debug\net10.0\diakok.pdb
+C:\Users\giran\Desktop\diakok\diakok\obj\Debug\net10.0\diakok.genruntimeconfig.cache
+C:\Users\giran\Desktop\diakok\diakok\obj\Debug\net10.0\ref\diakok.dll

@@ -1,0 +1,4 @@
+Periféria: 7 db
+Kijelző: 3 db
+Kábel: 3 db
+Tároló: 2 db

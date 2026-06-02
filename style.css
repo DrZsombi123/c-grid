@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    color: #222;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+/* Mobile-first: 1 oszlop */
+.schedule {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.day {
+    display: grid;
+    grid-auto-rows: minmax(56px, auto);
+    gap: 10px;
+    padding: 12px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.day h2 {
+    margin: 0 0 6px;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.lesson {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+    font-weight: bold;
+}
+
+.ora {
+    font-size: 0.75rem;
+    font-weight: normal;
+    opacity: 0.7;
+    margin-top: 4px;
+}
+
+/* Összevont órák */
+.span2 { grid-row: span 2; }
+.span3 { grid-row: span 3; }
+
+/* Tantárgy színek */
+.ofo        { background: #ffd6a5; }
+.tesi       { background: #caffbf; }
+.matek      { background: #a0c4ff; }
+.fizika     { background: #bdb2ff; }
+.irodalom   { background: #ffc6ff; }
+.magyar     { background: #fdffb6; }
+.tortenelem { background: #9bf6ff; }
+.nemet      { background: #ffadad; }
+.angol      { background: #b9fbc0; }
+.asztali    { background: #ff9b85; }
+.adatbazis  { background: #ffd97d; }
+.szakangol  { background: #aaf0d1; }
+.web        { background: #d0bdf4; }
+.ikt        { background: #84dcc6; }
+
+/* Animáció csak a szakmai tárgyakon */
+.szakmai {
+    animation: lebeges 2s ease-in-out infinite;
+}
+
+@keyframes lebeges {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(-5px); }
+    100% { transform: translateY(0); }
+}
+
+.szakmai:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+@media (min-width: 700px) {
+    .schedule {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 1100px) {
+    .schedule {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}

@@ -1,0 +1,16 @@
+azonosito;datum;termek;kategoria;darab;egysegar;fizetesi_mod
+1001;2024-03-01;Egér;Periféria;2;4500;kártya
+1002;2024-03-01;Billentyűzet;Periféria;1;8900;készpénz
+1003;2024-03-02;Monitor;Kijelző;1;52000;kártya
+1004;2024-03-02;HDMI kábel;Kábel;3;1500;kártya
+1005;2024-03-03;SSD 1TB;Tároló;2;19900;átutalás
+1006;2024-03-03;Egér;Periféria;1;4500;készpénz
+1007;2024-03-04;Webkamera;Periféria;1;12000;kártya
+1008;2024-03-05;Monitor;Kijelző;2;52000;átutalás
+1009;2024-03-05;USB hub;Kábel;4;3200;kártya
+1010;2024-03-06;SSD 1TB;Tároló;1;19900;készpénz
+1011;2024-03-06;Egér;Periféria;3;4500;kártya
+1012;2024-03-07;Headset;Periféria;1;15900;kártya
+1013;2024-03-08;HDMI kábel;Kábel;2;1500;átutalás
+1014;2024-03-08;Billentyűzet;Periféria;2;8900;kártya
+1015;2024-03-09;Monitor;Kijelző;1;52000;kártya

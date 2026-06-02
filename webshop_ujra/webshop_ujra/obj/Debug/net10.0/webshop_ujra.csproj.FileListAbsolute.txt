@@ -1,0 +1,14 @@
+C:\Users\giran\Desktop\webshop_ujra\webshop_ujra\bin\Debug\net10.0\webshop_ujra.exe
+C:\Users\giran\Desktop\webshop_ujra\webshop_ujra\bin\Debug\net10.0\webshop_ujra.deps.json
+C:\Users\giran\Desktop\webshop_ujra\webshop_ujra\bin\Debug\net10.0\webshop_ujra.runtimeconfig.json
+C:\Users\giran\Desktop\webshop_ujra\webshop_ujra\bin\Debug\net10.0\webshop_ujra.dll
+C:\Users\giran\Desktop\webshop_ujra\webshop_ujra\bin\Debug\net10.0\webshop_ujra.pdb
+C:\Users\giran\Desktop\webshop_ujra\webshop_ujra\obj\Debug\net10.0\webshop_ujra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\giran\Desktop\webshop_ujra\webshop_ujra\obj\Debug\net10.0\webshop_ujra.AssemblyInfoInputs.cache
+C:\Users\giran\Desktop\webshop_ujra\webshop_ujra\obj\Debug\net10.0\webshop_ujra.AssemblyInfo.cs
+C:\Users\giran\Desktop\webshop_ujra\webshop_ujra\obj\Debug\net10.0\webshop_ujra.csproj.CoreCompileInputs.cache
+C:\Users\giran\Desktop\webshop_ujra\webshop_ujra\obj\Debug\net10.0\webshop_ujra.dll
+C:\Users\giran\Desktop\webshop_ujra\webshop_ujra\obj\Debug\net10.0\refint\webshop_ujra.dll
+C:\Users\giran\Desktop\webshop_ujra\webshop_ujra\obj\Debug\net10.0\webshop_ujra.pdb
+C:\Users\giran\Desktop\webshop_ujra\webshop_ujra\obj\Debug\net10.0\webshop_ujra.genruntimeconfig.cache
+C:\Users\giran\Desktop\webshop_ujra\webshop_ujra\obj\Debug\net10.0\ref\webshop_ujra.dll
